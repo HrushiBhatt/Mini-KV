@@ -1,0 +1,16 @@
+# Build artifacts
+kvserver
+bench_client
+*.o
+*.dSYM/
+
+# Runtime artifacts
+kvstore.wal
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
